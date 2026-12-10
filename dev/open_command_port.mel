@@ -1,0 +1,2 @@
+// Run in Maya's Script Editor (MEL tab) so VS Code can send code to Maya.
+commandPort -name "localhost:7001" -sourceType "mel" -echoOutput;

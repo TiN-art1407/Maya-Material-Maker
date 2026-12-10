@@ -1,0 +1,2 @@
+# Maya autocomplete for VS Code (not needed to run the tool in Maya)
+types-maya
